@@ -1,0 +1,436 @@
+/* ===============================
+   InsightForge AI
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+html,body{
+    background:#F8FAFC;
+}
+
+#MainMenu,
+footer,
+header{
+    visibility:hidden;
+}
+
+.block-container{
+    padding:1rem 2rem;
+    max-width:1400px;
+}
+
+/* ===============================
+   Sidebar
+================================ */
+
+section[data-testid="stSidebar"]{
+    background:#0F172A;
+    width:230px !important;
+    border-right:1px solid rgba(255,255,255,.08);
+}
+
+section[data-testid="stSidebar"] *{
+    color:white;
+}
+
+section[data-testid="stSidebar"] .stButton>button{
+
+    background:transparent;
+
+    border:none;
+
+    border-radius:12px;
+
+    text-align:left;
+
+    height:42px;
+
+    font-size:15px;
+
+    transition:.25s;
+
+}
+
+section[data-testid="stSidebar"] .stButton>button:hover{
+
+    background:#1E293B;
+
+    transform:translateX(6px);
+
+}
+
+/* ===============================
+   Hero Banner
+================================ */
+
+.hero{
+
+    background:linear-gradient(135deg,#0F172A,#312E81,#4F46E5);
+
+    color:white;
+
+    border-radius:22px;
+
+    padding:40px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 15px 35px rgba(79,70,229,.18);
+
+}
+
+.hero h1{
+
+    margin:0;
+
+    font-size:44px;
+
+    font-weight:700;
+
+}
+
+.hero p{
+
+    margin-top:12px;
+
+    font-size:18px;
+
+    color:#E2E8F0;
+
+}
+
+/* ===============================
+   Cards
+================================ */
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:22px;
+
+    border:1px solid #E5E7EB;
+
+    box-shadow:0 6px 20px rgba(15,23,42,.05);
+
+    transition:.25s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 14px 30px rgba(79,70,229,.12);
+
+}
+
+/* ===============================
+   Upload Card
+================================ */
+
+.upload-card{
+
+    border:2px dashed #C7D2FE;
+
+    border-radius:18px;
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    transition:.25s;
+
+}
+
+.upload-card:hover{
+
+    border-color:#6366F1;
+
+}
+
+/* ===============================
+   Metric Cards
+================================ */
+
+.metric-card{
+
+    background:white;
+
+    border-radius:16px;
+
+    padding:18px;
+
+    border:1px solid #E5E7EB;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.04);
+
+}
+
+.metric-number{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#4F46E5;
+
+}
+
+.metric-title{
+
+    color:#64748B;
+
+    font-size:14px;
+
+}
+/* ===============================
+   Module Cards
+================================ */
+
+.module-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:22px;
+
+    border:1px solid #E5E7EB;
+
+    min-height:185px;
+
+    transition:.25s;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.05);
+
+}
+
+.module-card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:#6366F1;
+
+    box-shadow:0 14px 28px rgba(79,70,229,.15);
+
+}
+
+.module-icon{
+
+    font-size:42px;
+
+    margin-bottom:12px;
+
+}
+
+.module-title{
+
+    font-size:24px;
+
+    font-weight:600;
+
+    color:#111827;
+
+}
+
+.module-desc{
+
+    margin-top:8px;
+
+    color:#6B7280;
+
+    line-height:1.6;
+
+    font-size:15px;
+
+}
+
+/* ===============================
+   Buttons
+================================ */
+
+.stButton>button{
+
+    width:100%;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(90deg,#2563EB,#7C3AED);
+
+    color:white;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    transition:.25s;
+
+}
+
+.stButton>button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(124,58,237,.25);
+
+}
+
+/* ===============================
+   File Uploader
+================================ */
+
+[data-testid="stFileUploaderDropzone"]{
+
+    border:2px dashed #C7D2FE;
+
+    border-radius:18px;
+
+    background:white;
+
+    padding:25px;
+
+}
+
+[data-testid="stFileUploaderDropzone"]:hover{
+
+    border-color:#6366F1;
+
+}
+
+/* ===============================
+   Metrics
+================================ */
+
+[data-testid="metric-container"]{
+
+    background:white;
+
+    border:1px solid #E5E7EB;
+
+    border-radius:16px;
+
+    padding:14px;
+
+    box-shadow:0 6px 15px rgba(0,0,0,.04);
+
+}
+
+/* ===============================
+   Tables
+================================ */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:16px;
+
+    overflow:hidden;
+
+    border:1px solid #E5E7EB;
+
+}
+
+/* ===============================
+   Inputs
+================================ */
+
+.stTextInput input,
+.stSelectbox,
+.stMultiSelect{
+
+    border-radius:10px;
+
+}
+
+/* ===============================
+   Alerts
+================================ */
+
+.stSuccess,
+.stInfo,
+.stWarning,
+.stError{
+
+    border-radius:12px;
+
+}
+
+/* ===============================
+   Divider
+================================ */
+
+hr{
+
+    border:1px solid #EEF2F7;
+
+}
+
+/* ===============================
+   Scrollbar
+================================ */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6366F1;
+
+    border-radius:20px;
+
+}
+
+/* ===============================
+   Responsive
+================================ */
+
+@media(max-width:900px){
+
+.block-container{
+
+padding:1rem;
+
+}
+
+.hero{
+
+padding:28px;
+
+}
+
+.hero h1{
+
+font-size:34px;
+
+}
+
+.module-card{
+
+min-height:auto;
+
+}
+
+section[data-testid="stSidebar"]{
+
+width:100% !important;
+
+}
+
+}
