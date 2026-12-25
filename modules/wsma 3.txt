@@ -1,0 +1,37 @@
+web_server_logs = [
+    "192.168.1.1 - - [10/Oct/2023:10:30:45] GET /page1 HTTP/1.1 200",
+    "192.168.1.2 - - [10/Oct/2023:10:31:15] GET /page2 HTTP/1.1 404"
+]
+clickstream_data = [
+    "/home",
+    "/products",
+    "/products/product1",
+    "/about",
+    "/contact"
+]
+def analyze_web_logs(logs):
+    total_requests = len(logs)
+    successful_requests = sum(
+        1 for log in logs if log.endswith("200")
+    )
+    print("Total Requests:", total_requests)
+    print("Successful Requests:", successful_requests)
+    error_rate = (
+        (total_requests - successful_requests) / total_requests
+    ) * 100
+    print("Error Rate: {:.2f}%".format(error_rate))
+def analyze_clickstream_data(data):
+    page_counts = {}
+    for page in data:
+        if page in page_counts:
+            page_counts[page] += 1
+        else:
+            page_counts[page] = 1
+    print("Page View Counts:")
+    for page, count in page_counts.items():
+        print(page, ":", count)
+if __name__ == "__main__":
+    print("Web Server Log Analysis:")
+    analyze_web_logs(web_server_logs)
+    print("\nClickstream Data Analysis:")
+    analyze_clickstream_data(clickstream_data)
